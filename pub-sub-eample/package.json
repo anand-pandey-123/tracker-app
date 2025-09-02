@@ -1,0 +1,22 @@
+{
+  "name": "pub-sub-eample",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "tsc -b && node ./dist/index.js",
+    "server": "tsc -b && node ./dist/ws-server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@faker-js/faker": "^10.0.0",
+    "@types/ws": "^8.18.1",
+    "ioredis": "^5.7.0",
+    "typescript": "^5.9.2",
+    "ws": "^8.18.3"
+  }
+}
